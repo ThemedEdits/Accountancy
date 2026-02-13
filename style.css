@@ -20,6 +20,10 @@
   box-sizing: border-box;
 }
 
+html, body {
+  overflow-x: hidden;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -136,14 +140,21 @@ h2 {
 
 /* sticky header */
 .sticky-header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  width: 100%;
   background-color: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(8px);
   box-shadow: 0 2px 15px rgba(11, 30, 51, 0.05);
   z-index: 1000;
   padding: 1rem 0;
 }
+
+body {
+  padding-top: 90px;
+}
+
 
 .header-container {
   display: flex;

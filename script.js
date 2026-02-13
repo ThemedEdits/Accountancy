@@ -151,5 +151,11 @@ window.addEventListener('load', () => {
 
 
 
-// 9. Note: About.html & Services.html are placeholders — this page links them.
-// For demo, they work as anchor fallback; in production, create separate pages.
+window.addEventListener("scroll", () => {
+  const header = document.querySelector(".sticky-header");
+  if (window.scrollY > 30) {
+    header.style.padding = "1rem 0";
+  } else {
+    header.style.padding = "1rem 0";
+  }
+});
